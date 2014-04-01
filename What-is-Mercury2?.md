@@ -1,5 +1,4 @@
-
-### Important! Current State
+**Important! Current State**
 
 ## How It Works
 

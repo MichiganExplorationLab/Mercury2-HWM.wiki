@@ -15,10 +15,10 @@ At its core Mercury2 consists of two main components, the user interface (''the 
 The important thing to note about the figure above is that Mercury2 allows for multiple HWM instances to be managed by a single UI instance. This is useful for distributed ground stations. Although the ground station setup is easier if the UI server and HWM hosts are on the same local network or virtual LAN, it is not required (for ground stations that are spread out over large geographic areas).
 
 === The User Interface ===
-The user interface component of Mercury2 (which runs on the "UI Server" in the figure above) will provide an easy to use web-based interface for the ground station. For ground station operators it provides a way to remotely configure the ground station, view the reservation history, and determine the current state of the ground station. For satellite operators, it offers an easy to use reservation wizard for scheduling access on the ground station as well as a "tracking" utility that will allow the user to monitor the ground station during their reservation. The user interface is still in early development and has not been released on Github yet. A development build will be released in the coming months.
+The user interface component of Mercury2 (which runs on the "UI Server" in the figure above) will provide an easy to use web-based interface for the ground station. For ground station operators it will provide a way to remotely configure the ground station, view the reservation history, and determine the current state of the ground station. For satellite operators, it will offer an easy to use reservation wizard for scheduling access on the ground station as well as a "tracking" utility that will allow the user to monitor the ground station during their reservation. The user interface is still in early development and has not been released on Github yet. A development build will be released in the coming months.
 
 === The Hardware Manager ===
-
+The hardware manager component of Mercury2 (which runs on the "HWM Hosts" in the figure above) is responsible for 
 
 ==== Data Pipelines ====
 

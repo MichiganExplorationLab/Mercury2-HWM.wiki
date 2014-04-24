@@ -8,7 +8,10 @@ Mercury2 is currently in a pre-release alpha state and is undergoing active deve
 
 ### How It Works
 
-At its core Mercury2 consists of two main components, the user interface (_the UI_) and the hardware manager (_the HWM_), which work together to provide scheduled access to the ground station. The figure below illustrates what a typical Mercury2 setup looks like. Descriptions of each component are provided below the illustration.
+At its core Mercury2 consists of two main components, the user interface (_the UI_) and the hardware manager (_the HWM_), which work together to control the ground station. The figure below illustrates what a typical Mercury2 setup may look like.
+
+![Mercury2 high level architecture](http://i.imgur.com/yjD3oKj.png)
+A high level overview of a typical Mercury2 setup. The important thing to note about the figure above is that Mercury2 allows for multiple HWM instances to be managed by a single UI instance. This is useful for distributed ground stations. Although the ground station setup is easier if the UI server and HWM hosts are on the same local network or virtual LAN, it is not required (for ground stations spread out over large geographic areas).
 
 **The User Interface**
 The user interface is responsible for providing users and ground station operators with 

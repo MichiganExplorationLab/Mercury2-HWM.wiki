@@ -18,8 +18,18 @@ The important thing to note about the figure above is that Mercury2 allows for m
 The user interface component of Mercury2 (which runs on the "UI Server" in the figure above) will provide an easy to use web-based interface for the ground station. For ground station operators it will offer a way to remotely configure the ground station, view the reservation history, and determine the current state of the ground station. For satellite operators, it will offer an easy to use reservation wizard for scheduling access on the ground station as well as a "tracking" utility that will allow the user to monitor the ground station during their reservation. The user interface is still in early development and has not been released on Github yet. A development build will be released in the coming months.
 
 === The Hardware Manager ===
-The hardware manager component of Mercury2 (which runs on the "HWM Hosts" in the figure above) is responsible for 
+The hardware manager component of Mercury2, which runs on the "HWM Hosts" in the figure above, is responsible for coordinating with the UI to configure and provide access to ground station hardware. It consists of a Python application designed around the [https://twistedmatrix.com/trac/ Twisted] asynchronous framework.
 
-==== Data Pipelines ====
+==== Pipelines ====
+
+==== Reservations and Sessions ====
+
+==== Data and Telemetry Streams ====
+
+==== User Interface Interactions ====
+
+==== Commands and Permissions ====
 
 ==== Hardware Drivers ====
+
+==== For Developers ==== 

@@ -19,17 +19,3 @@ The user interface component of Mercury2 (which runs on the "UI Server" in the f
 
 === The Hardware Manager ===
 The hardware manager component of Mercury2, which runs on the "HWM Hosts" in the figure above, is responsible for coordinating with the UI to configure and provide access to ground station hardware. It consists of a Python application designed around the [https://twistedmatrix.com/trac/ Twisted] asynchronous framework.
-
-==== Pipelines ====
-
-==== Reservations and Sessions ====
-
-==== Data and Telemetry Streams ====
-
-==== User Interface Interactions ====
-
-==== Commands and Permissions ====
-
-==== Hardware Drivers ====
-
-==== For Developers ==== 

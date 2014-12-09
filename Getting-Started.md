@@ -1,8 +1,8 @@
 This page will guide you through the process of setting up the Mercury2 Hardware Manager and User Interface. The following guide is written assuming that you're using a Debian or Ubuntu host. Other platforms may be used, but these instructions may require modification to work.
 
-# Setting Up The Hardware Manager
+## Setting Up The Hardware Manager
 
 
-## Development Mode
+### Development Mode
 
-# Setting Up The User Interface
+## Setting Up The User Interface

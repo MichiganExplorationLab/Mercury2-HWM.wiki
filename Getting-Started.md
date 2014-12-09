@@ -3,6 +3,6 @@ This page will guide you through the process of setting up the Mercury2 Hardware
 ## Setting Up The Hardware Manager
 
 
-### Development Mode
+#### Development Mode
 
 ## Setting Up The User Interface

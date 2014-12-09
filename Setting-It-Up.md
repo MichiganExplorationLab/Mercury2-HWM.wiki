@@ -1,3 +1,0 @@
-## Ground Station Setup
-
-## Installation

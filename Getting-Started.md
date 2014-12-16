@@ -81,4 +81,4 @@ You can also run the unit tests for a specific package, for example:
 trial hwm.hardware
 ```
 
-All pushed code changes must be backed by tests! See the [Twisted documentation](http://twistedmatrix.com/trac/wiki/TwistedTrial) for more about writing unit tests.
+It is good practice to run the full test suite after making a change to verify that there were no regressions. All pushed code changes must be backed by tests! See the [Twisted documentation](http://twistedmatrix.com/trac/wiki/TwistedTrial) for more about writing unit tests.

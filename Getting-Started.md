@@ -38,7 +38,7 @@ mkdir envs && cd envs
 virtualenv hwm
 ```
 
-Activate your virtual environment. After running this command your shell prompt should have (hwm) before it. 
+Activate your virtual environment. After running this command your shell prompt should have `(hwm)` before it. 
 ```
 source hwm/bin/activate
 ```

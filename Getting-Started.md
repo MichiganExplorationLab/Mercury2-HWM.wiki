@@ -26,20 +26,21 @@ su $USER
 
 Create directories for the Hardware Manager.
 ```
-sudo mkdir /var/mercury2_hwm
-sudo chown mercury2:mercury2 -R /var/mercury2_hwm
-sudo chmod 775 -R /var/mercury2_hwm
+sudo mkdir /var/mercury2
+sudo chown mercury2:mercury2 -R /var/mercury2
+sudo chmod 775 -R /var/mercury2
 ```
 
 Create a Python virtual environment. We will need to use Python 2.7 to support the Twisted networking library.
 ```
-cd /var/mercury2_hwm
-virtualenv env
+cd /var/mercury2
+mkdir envs && cd envs
+virtualenv hwm
 ```
 
 Activate your virtual environment. After running this command your shell prompt should have (hwm) before it. 
 ```
-source env/bin/activate
+source hwm/bin/activate
 ```
 
 Download the Hardware Manager source and switch to the `develop` branch.

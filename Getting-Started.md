@@ -167,7 +167,7 @@ If you are developing for the User Interface, it will likely be more convenient 
 ```
 python manage.py runserver --settings=mercury2.local_settings
 ```
-You should now be able to access the User Interface at `[server IP or localhost]:8000`. Once you login using your super user account at (localhost:8000/users/login/) you will be able to access the admin panel at (localhost:8000/admin/). If debug mode is enabled, you may notice a toolbar running down the right side of the page. This provides useful information for development including SQL query profiling (useful for identifying ORM bottlenecks) and request information.
+You should now be able to access the User Interface at `[server IP or localhost]:8000`. Once you login using your super user account at [localhost:8000/users/login/](localhost:8000/users/login/) you will be able to access the admin panel at [localhost:8000/admin/](localhost:8000/admin/). If debug mode is enabled, you may notice a toolbar running down the right side of the page. This provides useful information for development including SQL query profiling (useful for identifying ORM bottlenecks) and request information.
 
 While convenient, the development server should never be used in a production environment. See the [Public Deployment](#public-deployment) section for details on how to setup Apache for production use.
 

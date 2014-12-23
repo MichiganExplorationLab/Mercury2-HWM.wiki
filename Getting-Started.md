@@ -85,7 +85,7 @@ trial hwm.hardware
 It is good practice to run the full test suite after making a change to verify that there were no regressions. All pushed code changes must be backed by tests! See the [Twisted documentation](http://twistedmatrix.com/trac/wiki/TwistedTrial) for more about writing unit tests.
 
 # Setting Up The User Interface
-Now we will work on setting up the User Interface. This can be installed on any host that is accessible to the ground station's substations (i.e. Hardware Manager instances). The User Interface provides a web-based interface for ground station management, scheduling, and real time monitoring. It is built around the (Django web framework)[https://www.djangoproject.com/].
+Now we will work on setting up the User Interface. This can be installed on any host that is accessible to the ground station's substations (i.e. Hardware Manager instances). The User Interface provides a web-based interface for ground station management, scheduling, and real time monitoring. It is built around the [Django web framework](https://www.djangoproject.com/).
 
 ## Installation
 We will now install the User Interface into a Python virtual environment. If you haven't done so already, create the users, groups, and directories that will be used to run the User Interface.

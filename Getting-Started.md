@@ -153,7 +153,7 @@ Exit the Postgresql shell using `CTRL+D` and switch back to your normal user usi
 
 Now that a database has been created, we need to update the configuration with the database connection information. Copy `mercury2/local_settings.py.default` to `mercury2/local_settings.py` and open it in your favorite editor. Update `DATABASES` with your database name, username, and password from the last step. While we're here, also update your admin user information and set a long, random secret key. 
 
-Now we just have to migrate our database tables and create a superuser Django account. We will need to supply the `--settings=mercury2.local_settings` argument to tell Django where to find our database settings.
+Now we just have to migrate our database tables and create a superuser Django account. We will need to supply the `--settings=mercury2.local_settings` argument to let Django know where to find our database settings.
 ```
 python manage.py migrate --settings=mercury2.local_settings
 python manage.py createsuperuser --settings=mercury2.local_settings

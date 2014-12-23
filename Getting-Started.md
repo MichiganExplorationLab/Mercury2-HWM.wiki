@@ -57,11 +57,10 @@ Install the Hardware Manager and its dependencies.
 python setup.py install
 ```
 
-The Hardware Manager should now be installed at your ground station! As long as you're sourced into the virtual environment, you will be able to use the `mercury2` command to start the Hardware Manager. On first run, the default configuration files will be copied to your virtual environment.
+The Hardware Manager should now be installed at your ground station! As long as you're sourced into the virtual environment, you will be able to use the `mercury2` command to start the Hardware Manager. On first run, the default configuration files will be copied to the `/var/mercury2/hwm/config` directory.
 
 ## Configuration files
-
-
+After running the Hardware Manager for the first time, the default configuration files will be copied to the `config` directory. `configuration.yml` contains general substation setup, `devices.yml` contains device configuration, and `pipelines.yml` specifies the substation's pipeline setup. Each file contains additional information and configuration examples.
 
 ## Development mode
 If you plan on developing for the Hardware Manager (thanks!) you may find it useful to install it in development mode. This will allow changes you make to the source to be picked up automatically.

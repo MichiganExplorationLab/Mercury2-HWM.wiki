@@ -83,3 +83,92 @@ trial hwm.hardware
 ```
 
 It is good practice to run the full test suite after making a change to verify that there were no regressions. All pushed code changes must be backed by tests! See the [Twisted documentation](http://twistedmatrix.com/trac/wiki/TwistedTrial) for more about writing unit tests.
+
+# Setting Up The User Interface
+Now we will work on setting up the User Interface. This can be installed on any host that is accessible to the ground station's substations (i.e. Hardware Manager instances). The User Interface provides a web-based interface for ground station management, scheduling, and real time monitoring. It is built around the (Django web framework)[https://www.djangoproject.com/].
+
+## Installation
+We will now install the User Interface into a Python virtual environment. If you haven't done so already, create the users, groups, and directories that will be used to run the User Interface.
+
+```
+sudo groupadd mercury2
+sudo useradd -g mercury2 mercury2
+sudo usermod -a -G mercury2 $USER
+su $USER
+sudo mkdir /var/mercury2
+sudo chown mercury2:mercury2 -R /var/mercury2
+sudo chmod 775 -R /var/mercury2
+```
+The `su $USER` command forces a refresh of your group membership information, allowing you to write to the directory without having to log out and back in. 
+
+Next, create a Python 3.3 virtual environment for the user interface. See the Hardware Manager installation guide for information about installing virtualenv.
+```
+cd /var/mercury2
+mkdir envs && cd envs
+virtualenv -p /usr/bin/python3.3 ui
+``` 
+
+Activate the new virtual environment. After running this command your shell prompt should have `(ui)` before it.
+```
+source ui/bin/activate
+```
+
+Download the User Interface source code from github and switch to the `develop` branch.
+```
+cd ..
+mkdir ui && cd ui
+git init
+git remote add origin https://github.com/MichiganExplorationLab/Mercury2-UI.git
+git fetch origin
+git checkout develop
+```
+
+Next we will install the User Interface's python dependencies into the `ui` virtual environment.
+```
+sudo apt-get install python-psycopg2
+pip install -r requirements.txt
+```
+
+The User Interface has now been installed, however we still need to create a database for it. (PostgreSQL)[https://github.com/MichiganExplorationLab/Mercury2-UI.git] will be used for this guide, but any database supported by Django can be used. To begin, install PostgreSQL.
+```
+sudo apt-get update
+sudo apt-get install libpq-dev python-dev
+sudo apt-get install postgresql postgresql-contrib
+```
+
+Next, create a Postgresql database and role (user) for the User Interface.
+```
+sudo su - postgres
+createdb mercury2
+createuser -P
+```
+You will now be prompted for information about your new Postgresql user. Set the username as `mercury2` (or whatever you'd like, just substitute later on) and specify a password. You can just select "n" for the last three prompts.
+
+Next we need to enter the Postgresql shell to give our new user database access.
+```
+psql
+GRANT ALL PRIVILEGES ON DATABASE mercury2 TO mercury2;
+```
+Exit the Postgresql shell using `CTRL+D` and switch back to your normal user using `logout`.  
+
+Now that a database has been created, we need to update the configuration with the database connection information. Copy `mercury2/local_settings.py.default` to `mercury2/local_settings.py` and open it in your favorite editor. Update `DATABASES` with your database name, username, and password from the last step. While we're here, also update your admin user information and set a long, random secret key. 
+
+Now we just have to migrate our database tables and create a superuser Django account. We will need to supply the `--settings=mercury2.local_settings` argument to tell Django where to find our database settings.
+```
+python manage.py migrate --settings=mercury2.local_settings
+python manage.py createsuperuser --settings=mercury2.local_settings
+```
+Simply follow the prompts to setup your Django super user. This user will serve as the primary admin account for your ground station.
+
+The Mercury2 User Interface has now been installed! Proceed to the next section to learn how to run the server for development, or go to the [Public Deployment](#public_deployment) section to instructions on how to setup Apache.
+
+## Development Mode
+
+### Compass
+
+## Public Deployment
+
+### SSL
+
+### Apache Setup
+

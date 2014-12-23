@@ -160,7 +160,7 @@ python manage.py createsuperuser --settings=mercury2.local_settings
 ```
 Simply follow the prompts to setup your Django super user. This user will serve as the primary admin account for your ground station.
 
-The Mercury2 User Interface has now been installed! Proceed to the next section to learn how to run the server for development, or go to the [Public Deployment](#public_deployment) section to instructions on how to setup Apache.
+The Mercury2 User Interface has now been installed! Proceed to the next section to learn how to run the server for development, or go to the [Public Deployment](#public-deployment) section to instructions on how to setup Apache.
 
 ## Development Mode
 

@@ -163,8 +163,16 @@ Simply follow the prompts to setup your Django super user. This user will serve 
 The Mercury2 User Interface has now been installed! Proceed to the next section to learn how to run the server for development, or go to the [Public Deployment](#public-deployment) section to instructions on how to setup Apache.
 
 ## Development Mode
+If you are developing for the User Interface, it will likely be more convenient to run Django using the development server that ships with it. If you haven't already, set `DEBUG=True` in `local_settings.py` and use the following command to start the server. Make sure that the User Interface's virtual environment has been activated first. 
+```
+python manage.py runserver --settings=mercury2.local_settings
+```
+You should now be able to access the User Interface at `[server IP or localhost]:8000`. Once you login using your super user account at (localhost:8000/users/login/) you will be able to access the admin panel at (localhost:8000/admin/). If debug mode is enabled, you may notice a toolbar running down the right side of the page. This provides useful information for development including SQL query profiling (useful for identifying ORM bottlenecks) and request information.
+
+While convenient, the development server should never be used in a production environment. See the [Public Deployment](#public-deployment) section for details on how to setup Apache for production use.
 
 ### Compass
+The Mercury2 User Interface makes use of the [SASS CSS framework](http://sass-lang.com). SASS makes CSS much more powerful by allowing for inheritance, variables, and mix-ins, among other things. To make style sheet compilation more convenient, we can use [Compass](http://compass-style.org) to monitor for SCSS file changes and automatically compile our static files. Follow the instructions on Compass' website to install it. The User Interface comes with a default Compass configuration file so you can simply run `compass watch` from the root directory to monitor for style sheet changes.
 
 ## Public Deployment
 

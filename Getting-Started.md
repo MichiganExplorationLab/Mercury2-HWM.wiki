@@ -129,7 +129,7 @@ sudo apt-get install python-psycopg2
 pip install -r requirements.txt
 ```
 
-The User Interface has now been installed, however we still need to create a database for it. (PostgreSQL)[https://github.com/MichiganExplorationLab/Mercury2-UI.git] will be used for this guide, but any database supported by Django can be used. To begin, install PostgreSQL.
+The User Interface has now been installed, however we still need to create a database for it. [PostgreSQL](http://www.postgresql.org/) will be used for this guide, but any database supported by Django can be used. To begin, install PostgreSQL.
 ```
 sudo apt-get update
 sudo apt-get install libpq-dev python-dev
